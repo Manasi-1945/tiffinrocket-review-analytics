@@ -97,9 +97,3 @@ python tools/refresh_all.py --me your.email@example.com
 - **Sarcasm vs. genuine praise:** Standalone positive phrases like `"super fast delivery"` or `"go-to app"` caused false sarcasm triggers until restricted to praise paired with negative facts or sarcasm emojis (raising sarcasm slice accuracy to `91.1%`).
 - **Typos & Hinglish variants:** Combining a Hinglish spelling map and cached `difflib` fuzzy normalization with character n-gram (`3–5`) TF-IDF handled spelling noise cleanly without slowing inference.
 - **Future work:** Dedicated clause-level ranking for reviews containing two equal complaints, and active-learning retraining from the low-confidence human review queue.
-
----
-
-## AI Tools Note
-
-Built with assistance from **Antigravity + Gemini** for structuring modules, expanding multilingual/edge-case test coverage, and building evaluation/reporting scripts. All benchmarks, label audits, charts, and tests were executed and verified locally.

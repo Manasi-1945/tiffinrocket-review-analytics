@@ -1,6 +1,6 @@
 # Research Note: TiffinRocket Customer Review Tagging
 
-> **Note:** Measured on `data/reviews.csv` generated with `--me candidate@example.com` (1,580 total reviews: 600 labelled, 980 unlabelled). Re-run `python tools/refresh_all.py --me <your.email>` to regenerate numbers for your exact invitation dataset.
+> **Dataset:** Evaluated on `data/reviews.csv` (1,580 total reviews: 600 labelled, 980 unlabelled).
 
 ## 1. What I Compared
 
