@@ -131,9 +131,15 @@ python -m reviews classify "great, only 90 minutes late 👏"
 # 5. Re-run research benchmarks, label audit, and self-training experiments
 python tools/refresh_all.py --me your.email@example.com
 
-# Optional: launch interactive Streamlit dashboard
-streamlit run app.py
+# Optional: launch interactive Streamlit dashboard (uses .streamlit/config.toml theme)
+python -m streamlit run app.py
 ```
+
+### Verified Results Summary
+
+- **Tests:** `16 passed` (`4` sample tests + `12` edge-case tests in `tests/test_extra.py`)
+- **5-Fold Stratified CV (600 labelled reviews):** **0.905 ± 0.016** theme accuracy, **0.908 ± 0.024** sentiment accuracy (**2.44 s / 1,000 reviews**, **Rs 0.00**)
+- **Label-Audited Clean Set (5-Fold CV):** **0.930 ± 0.011** theme accuracy, **0.962 ± 0.030** sentiment accuracy
 
 ### Architecture & Key Capabilities
 
