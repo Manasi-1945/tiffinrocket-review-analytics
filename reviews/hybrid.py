@@ -271,10 +271,8 @@ class HybridReviewClassifier:
         if self.is_fitted:
             ml_t_probs, ml_s_probs = self._ml_predict_proba(feat_texts)
         else:
-            ml_t_probs, ml_s_probs = _rule_to_probs(rule_preds[0]) if False else (
-                [{t: 1.0 / len(THEMES) for t in THEMES} for _ in raw_texts],
-                [{s: 1.0 / len(SENTIMENTS) for s in SENTIMENTS} for _ in raw_texts],
-            )
+            ml_t_probs = [{t: 1.0 / len(THEMES) for t in THEMES} for _ in raw_texts]
+            ml_s_probs = [{s: 1.0 / len(SENTIMENTS) for s in SENTIMENTS} for _ in raw_texts]
 
         results: list[dict] = []
         for idx, (raw, rp, feat_t) in enumerate(zip(raw_texts, rule_preds, feat_texts)):
