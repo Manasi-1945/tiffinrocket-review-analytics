@@ -69,21 +69,62 @@ def _apply_clean_theme() -> None:
         """
         <style>
         .block-container {
-            padding-top: 2rem;
+            padding-top: 1.6rem;
             padding-bottom: 2.5rem;
-            max-width: 1120px;
+            max-width: 1140px;
         }
-        h1, h2, h3 {
-            letter-spacing: -0.015em;
+        .tr-topbar {
+            background-color: #13294b;
+            color: #f8fafc;
+            padding: 1.1rem 1.4rem;
+            border-radius: 10px;
+            border-bottom: 3px solid #2b6cb0;
+            margin-bottom: 1.15rem;
+        }
+        .tr-topbar h1 {
+            color: #ffffff;
+            margin: 0;
+            font-size: 1.6rem;
             font-weight: 600;
+            letter-spacing: -0.015em;
+        }
+        .tr-topbar p {
+            color: #cbd5e1;
+            margin: 0.25rem 0 0 0;
+            font-size: 0.92rem;
+        }
+        h2, h3, .stSubheader {
+            color: #13294b !important;
+            letter-spacing: -0.01em;
+            font-weight: 600 !important;
         }
         div[data-testid="stMetric"] {
-            border: 1px solid rgba(148, 163, 184, 0.25);
+            background-color: #ffffff;
+            border: 1px solid #cbd5e1;
+            border-top: 3px solid #1e3a5f;
             border-radius: 8px;
             padding: 0.75rem 0.95rem;
+            box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+        }
+        div[data-testid="stMetricLabel"] {
+            color: #475569;
+            font-weight: 500;
         }
         div[data-testid="stMetricValue"] {
+            color: #0f172a;
             font-size: 1.55rem;
+        }
+        div[data-testid="stDataFrame"], div[data-testid="stTable"] {
+            background-color: #ffffff;
+            border-radius: 8px;
+        }
+        button[data-baseweb="tab"] {
+            font-weight: 500;
+            color: #334155;
+        }
+        button[data-baseweb="tab"][aria-selected="true"] {
+            color: #13294b;
+            font-weight: 600;
         }
         </style>
         """,
@@ -460,8 +501,15 @@ def main() -> None:
     st.set_page_config(page_title="TiffinRocket Review Analytics", layout="wide")
     _apply_clean_theme()
 
-    st.title("TiffinRocket Review Analytics")
-    st.caption("Customer complaint tagging, sentiment analysis, and weekly operations reporting")
+    st.markdown(
+        """
+        <div class="tr-topbar">
+            <h1>TiffinRocket Review Analytics</h1>
+            <p>Customer complaint tagging, sentiment analysis, and weekly operations reporting</p>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
 
     all_rows, week_starts = _load_data()
     week_options = ["All Weeks"] + [f"Week {i+1} ({ws})" for i, ws in enumerate(week_starts)]
