@@ -1,0 +1,37 @@
+review_id,date,text,given_theme,suggested_theme,theme_prob,given_sentiment,suggested_sentiment,sent_prob
+R00001,2026-09-14,"Great app, easy to use. a bit oily though. recommended 🔥🔥🔥",other,other,0.98,neutral,positive,0.973
+R00069,2026-09-15,Ordered for my family. usually good but bahut mehenga hai. disappointed 👎👎,price,price,0.682,neutral,negative,0.942
+R00093,2026-09-15,"bhai. small moxup in the order, fine. will see next time 😐",app_issue,app_issue,0.735,negative,neutral,0.908
+R00135,2026-09-16,"bhai. cheese had gone hard, totally cold",rude_staff,rude_staff,0.71,positive,negative,0.907
+R00209,2026-09-17,tiffinrocket. a little costly but fine. and the rider was rude 🤷🤷,price,price,0.413,negative,neutral,0.866
+R00257,2026-09-18,nothing special. ok,app_issue,app_issue,0.754,negative,neutral,0.953
+R00307,2026-09-19,Seriously. customer care hung up on me. never ordering again 👎👎👎,other,other,0.573,positive,negative,0.943
+R00309,2026-09-19,3rd time this month. had to restart the app once. chalega,app_issue,app_issue,0.798,neutral,negative,0.93
+R00330,2026-09-19,"Seriously. burger was warm-ish, ok",cold_food,cold_food,0.814,neutral,negative,0.942
+R00369,2026-09-20,khana accha tha but delivery charge is more than the food. uninstalling 😡,price,price,0.799,neutral,negative,0.987
+R00421,2026-09-21,"Small mixup in the order, fine",app_issue,wrong_item,0.872,negative,negative,0.576
+R00467,2026-09-22,App keeps logging me out. 1 star 😡😡😡,wrong_item,wrong_item,0.532,neutral,negative,0.968
+R00500,2026-09-22,good,cold_food,other,0.862,positive,positive,0.83
+R00504,2026-09-22,"honestly. lovely rider, shouted at me for asking where he was. amazing service",wrong_item,wrong_item,0.722,neutral,negative,0.969
+R00807,2026-09-28,Ordered dinner last night. paneer roll tasted like home. love it 🔥🔥🔥,price,other,0.928,negative,positive,0.899
+R00819,2026-09-28,"Order was delayed again. also mera pav bhaji kahan hai, bag mein nahi tha. and the food was a bit cold. please fix this 👎👎👎",late_delivery,late_delivery,0.484,neutral,negative,0.977
+R00820,2026-09-28,3rd time this month. lovvve the masala dosa but rider asked me to come down 4 floors and was rude about it. disappointed!!!,rude_staff,rude_staff,0.809,neutral,negative,0.927
+R00896,2026-09-30,hostel order. half my order missing. pathetic 😤,price,wrong_item,0.871,positive,negative,0.985
+R00903,2026-09-30,"Ordered dinner last night. wow so cheap, only rs 199 for a hakka noodles. well done TiffinRocket",rude_staff,rude_staff,0.553,positive,negative,0.962
+R00917,2026-09-30,The veg thali was stone cold. also too expensive. 1 star 🤬🤬,price,price,0.564,neutral,negative,0.97
+R00929,2026-09-30,food was tasty but the app froze 3 times while ordering,app_issue,app_issue,0.4,neutral,negative,0.811
+R00963,2026-10-01,bhai. a little costly but fine. and the rder was rude,price,price,0.559,neutral,negative,0.844
+R00983,2026-10-01,Bekaar taste. never ordering again 🤬,cold_food,cold_food,0.375,positive,negative,0.975
+R01021,2026-10-02,"TiffinRocket. gooood value for money, cmobo offer was nice. keep it up 🙏🙏!!!",price,other,0.951,positive,positive,0.92
+R01093,2026-10-03,"Chutney was missing, not a big thing. chalega 🤷",wrong_item,wrong_item,0.63,neutral,negative,0.809
+R01125,2026-10-03,yaar. had to restart the app once. chalega 😐😐,app_issue,app_issue,0.686,negative,neutral,0.84
+R01153,2026-10-04,Hostel order. nice packaging but hakka noodles arrived cold and soggy. kya bakwas hai,cold_food,cold_food,0.719,neutral,negative,0.949
+R01215,2026-10-05,yaar. my go-to app for dinner. love it 😍😍😍,app_issue,other,0.833,neutral,neutral,0.724
+R01272,2026-10-06,ordered dinner last night. love the pizza but overriced burger. plus 20 min delay. 1 star,price,price,0.448,neutral,negative,0.934
+R01324,2026-10-07,Ordered dinner last night. half my order missing and overpriced paneer roll. 1 star,price,wrong_item,0.835,negative,negative,0.945
+R01331,2026-10-07,"Hostel order. super fast delivery, hot food, happy. could be spicier. willll order again 🔥🔥🔥",other,other,0.949,neutral,positive,0.904
+R01342,2026-10-07,Khana accha tha but food was cold. pathetic,cold_food,cold_food,0.464,neutral,negative,0.909
+R01353,2026-10-08,Usually good but bhut mehenga hai. bekaar 😞😞,price,price,0.69,neutral,negative,0.779
+R01559,2026-10-11,Bhai. khana accha tha but too costly for students. thoda thanda bhi tha. please fix this,price,price,0.371,neutral,negative,0.988
+R01568,2026-10-11,"TiffinRocket. chtney was missing, not a big thing",wrong_item,wrong_item,0.809,neutral,negative,0.95
+R01572,2026-10-11,"Biryani was warm-ish, ok",cold_food,cold_food,0.773,neutral,negative,0.904

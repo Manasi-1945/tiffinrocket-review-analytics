@@ -1,0 +1,450 @@
+{
+  "dataset": {
+    "total_rows": 1580,
+    "labelled_rows": 600,
+    "unlabelled_rows": 980,
+    "theme_distribution": {
+      "other": 188,
+      "wrong_item": 87,
+      "price": 78,
+      "cold_food": 73,
+      "rude_staff": 57,
+      "late_delivery": 51,
+      "app_issue": 66
+    },
+    "sentiment_distribution": {
+      "neutral": 94,
+      "negative": 382,
+      "positive": 124
+    }
+  },
+  "cv_comparison": [
+    {
+      "name": "Keywords & Rules (multilingual + sarcasm/negation)",
+      "theme_mean": 0.895,
+      "theme_std": 0.025413251136628214,
+      "sent_mean": 0.9016666666666666,
+      "sent_std": 0.013693063937629141,
+      "sec_per_1k": 1.7331353334399562,
+      "rs_per_1k": 0.0
+    },
+    {
+      "name": "Pure-Python Multinomial NB (word + char n-grams)",
+      "theme_mean": 0.8066666666666666,
+      "theme_std": 0.02969754946867576,
+      "sent_mean": 0.8933333333333333,
+      "sent_std": 0.030844592538869595,
+      "sec_per_1k": 0.5359733337536454,
+      "rs_per_1k": 0.0
+    },
+    {
+      "name": "TF-IDF (word+char n-grams) + Logistic Regression",
+      "theme_mean": 0.885,
+      "theme_std": 0.04346134936801763,
+      "sent_mean": 0.9,
+      "sent_std": 0.020412414523193145,
+      "sec_per_1k": 0.5732955007503431,
+      "rs_per_1k": 0.0
+    },
+    {
+      "name": "Hybrid (Rules + TF-IDF Logistic Regression)",
+      "theme_mean": 0.905,
+      "theme_std": 0.016244657241348253,
+      "sent_mean": 0.9083333333333333,
+      "sent_std": 0.02429563289518875,
+      "sec_per_1k": 2.439743999081353,
+      "rs_per_1k": 0.0
+    }
+  ],
+  "cleaned_cv": {
+    "name": "Hybrid on Label-Audited Clean Set (5-fold CV)",
+    "theme_mean": 0.93,
+    "theme_std": 0.011180339887498942,
+    "sent_mean": 0.9616666666666667,
+    "sent_std": 0.030390970881350773,
+    "sec_per_1k": 2.588911831844598,
+    "rs_per_1k": 0.0
+  },
+  "self_training": {
+    "train_labelled": 480,
+    "test_heldout": 120,
+    "unlabelled_total": 980,
+    "pseudo_accepted": 235,
+    "conf_threshold": 0.82,
+    "base_theme_acc": 0.8917,
+    "base_sent_acc": 0.9667,
+    "self_train_theme_acc": 0.8917,
+    "self_train_sent_acc": 0.9583,
+    "theme_delta": 0.0,
+    "sent_delta": -0.0083
+  },
+  "theme_classification_report": {
+    "late_delivery": {
+      "precision": 1.0,
+      "recall": 0.7647058823529411,
+      "f1-score": 0.8666666666666667,
+      "support": 51.0
+    },
+    "cold_food": {
+      "precision": 0.922077922077922,
+      "recall": 0.9726027397260274,
+      "f1-score": 0.9466666666666667,
+      "support": 73.0
+    },
+    "wrong_item": {
+      "precision": 0.8488372093023255,
+      "recall": 0.8390804597701149,
+      "f1-score": 0.8439306358381503,
+      "support": 87.0
+    },
+    "rude_staff": {
+      "precision": 0.847457627118644,
+      "recall": 0.8771929824561403,
+      "f1-score": 0.8620689655172413,
+      "support": 57.0
+    },
+    "price": {
+      "precision": 0.8918918918918919,
+      "recall": 0.8461538461538461,
+      "f1-score": 0.868421052631579,
+      "support": 78.0
+    },
+    "app_issue": {
+      "precision": 0.9365079365079365,
+      "recall": 0.8939393939393939,
+      "f1-score": 0.9147286821705426,
+      "support": 66.0
+    },
+    "other": {
+      "precision": 0.9158415841584159,
+      "recall": 0.9840425531914894,
+      "f1-score": 0.9487179487179487,
+      "support": 188.0
+    },
+    "accuracy": 0.905,
+    "macro avg": {
+      "precision": 0.9089448815795909,
+      "recall": 0.8825311225128505,
+      "f1-score": 0.8930286597441136,
+      "support": 600.0
+    },
+    "weighted avg": {
+      "precision": 0.9067015324427115,
+      "recall": 0.905,
+      "f1-score": 0.9038907875109364,
+      "support": 600.0
+    }
+  },
+  "sentiment_classification_report": {
+    "positive": {
+      "precision": 0.9435483870967742,
+      "recall": 0.9435483870967742,
+      "f1-score": 0.9435483870967742,
+      "support": 124.0
+    },
+    "negative": {
+      "precision": 0.9154228855721394,
+      "recall": 0.9633507853403142,
+      "f1-score": 0.9387755102040817,
+      "support": 382.0
+    },
+    "neutral": {
+      "precision": 0.8108108108108109,
+      "recall": 0.6382978723404256,
+      "f1-score": 0.7142857142857143,
+      "support": 94.0
+    },
+    "accuracy": 0.9083333333333333,
+    "macro avg": {
+      "precision": 0.8899273611599082,
+      "recall": 0.848399014925838,
+      "f1-score": 0.8655365371955234,
+      "support": 600.0
+    },
+    "weighted avg": {
+      "precision": 0.9048462641746224,
+      "recall": 0.9083333333333333,
+      "f1-score": 0.904591836734694,
+      "support": 600.0
+    }
+  },
+  "theme_confusion_matrix": {
+    "labels": [
+      "late_delivery",
+      "cold_food",
+      "wrong_item",
+      "rude_staff",
+      "price",
+      "app_issue",
+      "other"
+    ],
+    "matrix": [
+      [
+        39,
+        1,
+        5,
+        2,
+        2,
+        0,
+        2
+      ],
+      [
+        0,
+        71,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        1,
+        73,
+        3,
+        2,
+        2,
+        6
+      ],
+      [
+        0,
+        3,
+        0,
+        50,
+        2,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        5,
+        3,
+        66,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        1,
+        59,
+        4
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        185
+      ]
+    ]
+  },
+  "sentiment_confusion_matrix": {
+    "labels": [
+      "positive",
+      "negative",
+      "neutral"
+    ],
+    "matrix": [
+      [
+        117,
+        6,
+        1
+      ],
+      [
+        1,
+        368,
+        13
+      ],
+      [
+        6,
+        28,
+        60
+      ]
+    ]
+  },
+  "confidence_coverage": [
+    {
+      "threshold": 0.45,
+      "coverage": 0.9417,
+      "kept_count": 565,
+      "theme_acc": 0.9168,
+      "sentiment_acc": 0.9133
+    },
+    {
+      "threshold": 0.55,
+      "coverage": 0.825,
+      "kept_count": 495,
+      "theme_acc": 0.9414,
+      "sentiment_acc": 0.9232
+    },
+    {
+      "threshold": 0.65,
+      "coverage": 0.6767,
+      "kept_count": 406,
+      "theme_acc": 0.9532,
+      "sentiment_acc": 0.936
+    },
+    {
+      "threshold": 0.75,
+      "coverage": 0.4783,
+      "kept_count": 287,
+      "theme_acc": 0.9721,
+      "sentiment_acc": 0.9477
+    }
+  ],
+  "slice_metrics": {
+    "emoji:no_emoji": {
+      "count": 329,
+      "theme_acc": 0.8967,
+      "sentiment_acc": 0.8997
+    },
+    "emoji:with_emoji": {
+      "count": 271,
+      "theme_acc": 0.9151,
+      "sentiment_acc": 0.9188
+    },
+    "length:long(>12w)": {
+      "count": 128,
+      "theme_acc": 0.7656,
+      "sentiment_acc": 0.8984
+    },
+    "length:medium(5-12w)": {
+      "count": 382,
+      "theme_acc": 0.9372,
+      "sentiment_acc": 0.9058
+    },
+    "length:short(<=4w)": {
+      "count": 90,
+      "theme_acc": 0.9667,
+      "sentiment_acc": 0.9333
+    },
+    "phenomenon:sarcasm_cue": {
+      "count": 56,
+      "theme_acc": 0.9107,
+      "sentiment_acc": 0.9107
+    },
+    "phenomenon:two_problems": {
+      "count": 90,
+      "theme_acc": 0.6889,
+      "sentiment_acc": 0.8889
+    },
+    "script:english": {
+      "count": 321,
+      "theme_acc": 0.9221,
+      "sentiment_acc": 0.9252
+    },
+    "script:hinglish": {
+      "count": 279,
+      "theme_acc": 0.8853,
+      "sentiment_acc": 0.8889
+    }
+  },
+  "error_examples": [
+    {
+      "review_id": "R00048",
+      "text": "Honestly. came 10 min late, not a big deal. thoda thanda bhi tha. chalega 😐...",
+      "true_theme": "late_delivery",
+      "pred_theme": "late_delivery",
+      "true_sentiment": "negative",
+      "pred_sentiment": "neutral",
+      "confidence": 0.573,
+      "category": "borderline_neutral_vs_negative"
+    },
+    {
+      "review_id": "R00001",
+      "text": "Great app, easy to use. a bit oily though. recommended 🔥🔥🔥",
+      "true_theme": "other",
+      "pred_theme": "other",
+      "true_sentiment": "neutral",
+      "pred_sentiment": "positive",
+      "confidence": 0.793,
+      "category": "borderline_positive_vs_neutral"
+    },
+    {
+      "review_id": "R00093",
+      "text": "bhai. small moxup in the order, fine. will see next time 😐",
+      "true_theme": "app_issue",
+      "pred_theme": "other",
+      "true_sentiment": "negative",
+      "pred_sentiment": "neutral",
+      "confidence": 0.73,
+      "category": "lexical_ambiguity_or_label_noise"
+    },
+    {
+      "review_id": "R00504",
+      "text": "honestly. lovely rider, shouted at me for asking where he was. amazing service",
+      "true_theme": "wrong_item",
+      "pred_theme": "rude_staff",
+      "true_sentiment": "neutral",
+      "pred_sentiment": "negative",
+      "confidence": 0.809,
+      "category": "sarcasm"
+    },
+    {
+      "review_id": "R00191",
+      "text": "Ok ok",
+      "true_theme": "wrong_item",
+      "pred_theme": "other",
+      "true_sentiment": "neutral",
+      "pred_sentiment": "neutral",
+      "confidence": 0.518,
+      "category": "short_text"
+    },
+    {
+      "review_id": "R00057",
+      "text": "hostel order. rider stopped for chai on the way i think, 75 min. also too expensive. pathetic",
+      "true_theme": "late_delivery",
+      "pred_theme": "price",
+      "true_sentiment": "negative",
+      "pred_sentiment": "negative",
+      "confidence": 0.456,
+      "category": "two_problems"
+    },
+    {
+      "review_id": "R00069",
+      "text": "Ordered for my family. usually good but bahut mehenga hai. disappointed 👎👎",
+      "true_theme": "price",
+      "pred_theme": "price",
+      "true_sentiment": "neutral",
+      "pred_sentiment": "negative",
+      "confidence": 0.783,
+      "category": "borderline_neutral_vs_negative"
+    },
+    {
+      "review_id": "R00061",
+      "text": "TiffinRocket. ekudm badhiya hakka noodles. could be spicier. thanks! ❤️",
+      "true_theme": "other",
+      "pred_theme": "other",
+      "true_sentiment": "neutral",
+      "pred_sentiment": "positive",
+      "confidence": 0.605,
+      "category": "borderline_positive_vs_neutral"
+    },
+    {
+      "review_id": "R00135",
+      "text": "bhai. cheese had gone hard, totally cold",
+      "true_theme": "rude_staff",
+      "pred_theme": "cold_food",
+      "true_sentiment": "positive",
+      "pred_sentiment": "negative",
+      "confidence": 0.801,
+      "category": "lexical_ambiguity_or_label_noise"
+    },
+    {
+      "review_id": "R00903",
+      "text": "Ordered dinner last night. wow so cheap, only rs 199 for a hakka noodles. well done TiffinRocket",
+      "true_theme": "rude_staff",
+      "pred_theme": "price",
+      "true_sentiment": "positive",
+      "pred_sentiment": "negative",
+      "confidence": 0.699,
+      "category": "sarcasm"
+    }
+  ]
+}
