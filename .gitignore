@@ -1,0 +1,6 @@
+data/reviews.csv
+data/reviews_cleaned.csv
+__pycache__/
+.pytest_cache/
+.env
+
